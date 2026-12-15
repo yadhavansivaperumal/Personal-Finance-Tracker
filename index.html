@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Finance Pro Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <h2>◢ BudgetPlanner</h2>
+
+        <nav>
+            <a class="active" href="#overview">⌂ Overview</a>
+            <a href="#transactions">♧ Transactions</a>
+            <a href="#expenses">▤ All Expense</a>
+            <a href="#payments">↯ Payments</a>
+            <a href="#goals">◎ Saving Goals</a>
+        </nav>
+
+        <div class="profile">
+            <div class="avatar">IT</div>
+            <div>
+                <b>GSYS FINTRACK</b>
+                <small>Personal Account</small>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main" id="overview">
+
+        <header>
+            <h3>Overview</h3>
+            <span>🔔 &nbsp; 👤</span>
+        </header>
+
+        <h1>Personal Finance Dashboard</h1>
+        <p class="subtitle">Welcome back! Here's your financial overview.</p>
+
+        <section class="cards">
+
+            <div class="card">
+                <p>Balance</p>
+                <h2 id="balance">₹0</h2>
+                <small>Available balance</small>
+            </div>
+
+            <div class="card">
+                <p>Income</p>
+                <h2 id="income">₹0</h2>
+                <small>Money received</small>
+            </div>
+
+            <div class="card">
+                <p>Expense</p>
+                <h2 id="expense">₹0</h2>
+                <small>Money spent</small>
+            </div>
+
+            <div class="card">
+                <p>Savings</p>
+                <h2 id="savings">₹0</h2>
+                <small>Net savings</small>
+            </div>
+
+        </section>
+
+        <section class="dashboard">
+
+            <div class="box performance">
+                <h3>Financial Performance</h3>
+                <canvas id="financeChart"></canvas>
+            </div>
+
+            <div class="box" id="expenses">
+                <h3>Expense Breakdown</h3>
+                <canvas id="expenseChart"></canvas>
+                <div id="categoryList"></div>
+            </div>
+
+            <div class="box" id="transactions">
+                <h3>Recent Transactions</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Category</th>
+                            <th>Amount</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="transactionList"></tbody>
+                </table>
+            </div>
+
+            <div class="box" id="payments">
+                <h3>Upcoming Payments</h3>
+                <p>Netflix — ₹649</p>
+                <p>Internet — ₹899</p>
+                <p>Music — ₹119</p>
+            </div>
+
+            <div class="box" id="goals">
+                <h3>Saving Goals</h3>
+                <p>🏖️ Holiday Fund</p>
+                <progress value="47" max="100"></progress>
+                <p>🚗 New Car</p>
+                <progress value="22" max="100"></progress>
+            </div>
+
+            <div class="box" id="addTransactionBox">
+                <h3>Add Transaction</h3>
+
+                <form id="transactionForm">
+
+                    <label>Name</label>
+                    <input id="Name"
+                           type="text"
+                           placeholder="Enter Name"
+                           required>
+
+                    <label>Amount</label>
+                    <input id="amount"
+                           type="number"
+                           min="0.01"
+                           step="0.01"
+                           placeholder="₹ Amount"
+                           required>
+
+                    <label>Type</label>
+                    <select id="type">
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+
+                    <label>Category</label>
+                    <select id="category">
+                        <option>Salary</option>
+                        <option>Food</option>
+                        <option>Rent</option>
+                        <option>Shopping</option>
+                        <option>Travel</option>
+                        <option>Bills</option>
+                        <option>Other</option>
+                    </select>
+
+                    <button type="submit">+ Add Transaction</button>
+
+                </form>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

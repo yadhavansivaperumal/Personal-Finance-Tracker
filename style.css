@@ -1,0 +1,280 @@
+/* Fix Dashboard Layout */
+* {
+    box-sizing: border-box;
+}
+
+.main {
+    min-width: 0;
+    padding: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    align-items: start;
+}
+
+.box {
+    min-width: 0;
+    overflow: hidden;
+    padding: 18px;
+}
+
+.performance canvas {
+    width: 100% !important;
+    height: 260px !important;
+}
+
+#expenses canvas {
+    width: 100% !important;
+    max-height: 230px;
+}
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}/* Sidebar menu fix */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1220;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #111c2e;
+    position: fixed;
+    padding: 25px;
+}
+
+.sidebar h2 {
+    color: #22c55e;
+    margin-bottom: 40px;
+}
+
+.sidebar p {
+    padding: 16px 10px;
+    color: #94a3b8;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.sidebar p:hover,
+.sidebar .active {
+    background: #20334a;
+    color: #22c55e;
+}
+
+.main {
+    margin-left: 230px;
+    padding: 35px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+.status {
+    color: #22c55e;
+    font-size: 12px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.card,
+.chart-box,
+.form-box,
+.table-box {
+    background: #172536;
+    border: 1px solid #29394d;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.card p {
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 25px;
+}
+
+.green h2 {
+    color: #22c55e;
+}
+
+.red h2 {
+    color: #ef4444;
+}
+
+.blue h2 {
+    color: #60a5fa;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.chart-box canvas {
+    margin-top: 25px;
+    max-height: 280px;
+}
+
+.form-box h2,
+.chart-box h2,
+.table-box h2 {
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    color: #94a3b8;
+    margin: 12px 0 7px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    background: #0b1220;
+    color: white;
+    border: 1px solid #34465c;
+    border-radius: 7px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #15803d;
+}
+
+.table-box {
+    margin-top: 25px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #29394d;
+}
+
+th {
+    color: #94a3b8;
+}
+
+.income-text {
+    color: #22c55e;
+}
+
+.expense-text {
+    color: #ef4444;
+}
+
+.delete-btn {
+    background: #dc2626;
+    padding: 8px 12px;
+    width: auto;
+    margin: 0;
+}
+
+@media(max-width: 1000px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}/* Sidebar menu fix */
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #b99aff;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 10px;
+    border-radius: 8px;
+}
+
+.sidebar nav a:hover {
+    background: #292044;
+    color: #ffffff;
+}
